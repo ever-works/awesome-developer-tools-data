@@ -1,0 +1,10 @@
+name: "Orkas"
+description: "Local-first desktop workspace for coordinating Claude Code, Codex and OpenCode in shared development projects."
+source_url: "https://orkas.ai/claude-code-opencode-cline-orchestration/?source=gh_everdevtools"
+category: "AI Coding Assistants"
+tags:
+  - "open-source"
+  - "ai-powered"
+icon_url: "https://orkas.ai/res/orkas.png"
+markdown: "## Details\n\nLocal-first desktop workspace for running supported coding agents such as Claude Code, Codex, and OpenCode in a project directory. Developers can review their results and hand work from one agent to another in a shared project. Each CLI needs its own installation and sign-in.\n\n- Platforms: macOS, Windows\n\n## Pricing\n\nFree MIT-licensed desktop app. External providers and optional hosted models can charge separately.\n\n## Links\n\n- Website: <https://orkas.ai/claude-code-opencode-cline-orchestration/?source=gh_everdevtools>\n- Repository: <https://github.com/Orkas-AI/Orkas>\n"
+updated_at: "2026-12-09 01:15"
