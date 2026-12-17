@@ -1,0 +1,12 @@
+name: "agentest"
+description: "Open-source pytest plugin and CLI that checks what AI agents actually did, from recorded traces: offline, deterministic, no LLM judge. Catches unearned success claims, wrong or unauthorized tool calls and skipped approvals."
+source_url: "https://github.com/srpadmanabhuni/agentest"
+category: "Testing & QA"
+tags:
+  - "open-source"
+  - "ai-powered"
+  - "python"
+  - "cli"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Platforms: CLI, pytest plugin, GitHub Action, local stdio MCP server\n- Input: OpenTelemetry GenAI traces (OTLP/JSON) and native logs from several agent frameworks\n- Output: pass, fail or n/a per check, with the evidence span for each failure\n\n## Pricing\n\nFree and open source (Apache-2.0), on PyPI as `agentest-ai`.\n\n## Links\n\n- Source: <https://github.com/srpadmanabhuni/agentest>\n- Docs: <https://github.com/srpadmanabhuni/agentest/tree/main/docs>\n- PyPI: <https://pypi.org/project/agentest-ai/>\n"
+updated_at: "2026-12-17 10:35"
