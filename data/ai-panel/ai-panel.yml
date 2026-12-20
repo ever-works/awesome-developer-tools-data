@@ -1,0 +1,11 @@
+name: "ai-panel"
+description: "MIT-licensed self-hosted AI API gateway in Go (Kratos) and React, with OpenAI- and Anthropic-compatible endpoints, upstream key pooling and failover, rate limits, and prepaid usage billing."
+source_url: "https://github.com/ai-dashboad/ai-panel"
+category: "API Development & Testing"
+tags:
+  - "open-source"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Details\n\n- Language: Go\n- Deployment: Docker\n\n## Pricing\n\nOpen Source.\n\n## Links\n\n- Website: <https://ai.dtok.io>\n- Repository: <https://github.com/ai-dashboad/ai-panel>\n\nLicense: MIT.\n"
+updated_at: "2026-12-20 15:50"
