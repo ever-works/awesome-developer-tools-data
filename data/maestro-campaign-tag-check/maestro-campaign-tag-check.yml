@@ -1,0 +1,11 @@
+name: "Maestro Campaign Tag Check"
+description: "Test whether redirects preserve UTM parameters and click IDs. This Node.js command compares each observed URL with the expected one and reports the step, field and type of change without printing the URLs or their values."
+source_url: "https://github.com/timkeeeeeen/maestro-campaign-tag-check"
+category: "Testing & QA"
+tags: 
+  - open-source
+  - cli
+  - javascript
+icon_url: "https://icons.duckduckgo.com/ip3/github.com.ico"
+markdown: "## Testing a redirect\n\nSave the expected URL and the addresses captured by your browser test in a JSON file. Run `node check.mjs example.json` to try the supplied fixture. The second step drops `utm_content`. The third still lacks it and changes the capitalization of `utm_source`.\n\nThe command runs locally on Node.js 22 or later. It reads a file or standard input and makes no network requests. Exit code 0 means the tags match, 1 flags a finding and 2 indicates invalid input.\n\n## Pricing\n\nFree and open source under the MIT license.\n\n## Links\n\n- [Source and tests](https://github.com/timkeeeeeen/maestro-campaign-tag-check)\n- [Tracking setup and the example URL used in the fixture](https://maestrogtm.com/linkedin-ads-reporting/#set-up-and-test-destination-tracking)\n"
+updated_at: "2026-12-23 09:50"
