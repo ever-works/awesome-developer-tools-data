@@ -1,0 +1,11 @@
+name: "12happy"
+description: "Uptime monitoring and status pages for websites, APIs and servers. By default a failure is confirmed from a second location before an alert goes out."
+source_url: "https://www.12hpy.com/?utm_source=ever-works-dev-tools&utm_medium=listing"
+category: "Observability & Debugging"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "monitoring"
+icon_url: "https://icons.duckduckgo.com/ip3/www.12hpy.com.ico"
+markdown: "## Details\n\n- Platforms: Web, iPhone, Android\n- Free plan checks: HTTP, keyword, ping and TCP\n- Free plan alerts: email, Slack, Microsoft Teams, Discord, Telegram and app push\n\n## Pricing\n\nFreemium. The free plan has 50 monitors checked every 5 minutes and 1 status page, no card needed. Pro is $15 a month and Agency $49 a month.\n\n## Links\n\n- Website: <https://www.12hpy.com/>\n- Pricing: <https://www.12hpy.com/pricing>\n"
+updated_at: "2026-12-25 09:18"
