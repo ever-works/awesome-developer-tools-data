@@ -1,6 +1,6 @@
 name: "12happy"
 description: "Uptime monitoring and status pages for websites, APIs and servers. By default a failure is confirmed from a second location before an alert goes out."
-source_url: "https://www.12hpy.com/?utm_source=ever-works-dev-tools&utm_medium=listing"
+source_url: "https://www.12hpy.com/"
 category: "Observability & Debugging"
 tags:
   - "freemium"
