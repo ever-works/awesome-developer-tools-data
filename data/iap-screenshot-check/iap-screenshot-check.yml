@@ -1,0 +1,11 @@
+name: "IAP Screenshot Check"
+description: "Client-side App Store Connect in-app purchase review screenshot validator checking pixel dimensions, format, and alpha transparency across six Apple platforms."
+source_url: "https://iapscreenshot.com/"
+category: "Testing & QA"
+tags:
+  - "browser"
+  - "free-plan"
+  - "mobile"
+icon_url: "https://icons.duckduckgo.com/ip3/iapscreenshot.com.ico"
+markdown: "## Overview\n\nIAP Screenshot Check is a free browser-based validator for Apple App Store Connect in-app purchase review screenshots. Drop a PNG or JPEG file to check dimensions, format, and transparency locally on your device.\n\n## Features\n\n- Validates screenshot pixel dimensions across iPhone, iPad, Mac, Apple TV, Apple Watch, and Apple Vision Pro\n- Checks PNG/JPEG format, 25 MiB file limit, and alpha transparency (with one-click opaque PNG export)\n- Runs 100% client-side in the browser with no uploads and no sign-in required\n- Includes an Apple screenshot dimension reference guide\n\n## Pricing\n\nFree, no account or sign-in required.\n\n## Links\n\n- Website: <https://iapscreenshot.com/>\n"
+updated_at: "2026-12-27 03:09"
