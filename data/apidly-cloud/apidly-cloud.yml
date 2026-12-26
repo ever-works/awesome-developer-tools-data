@@ -1,0 +1,12 @@
+name: "Apidly Cloud"
+description: "CLI, REST API and MCP server for launching and managing GPU servers billed by the second from prepaid credit."
+source_url: "https://apidly.com/"
+category: "Infrastructure & DevOps"
+tags:
+  - "paid"
+  - "cli"
+  - "api"
+featured: false
+icon_url: "https://icons.duckduckgo.com/ip3/apidly.com.ico"
+markdown: "## Overview\n\nApidly Cloud runs managed GPU servers for AI work, billed by the second from prepaid credit (top-ups from $10). It has a REST API, a CLI, SDKs and an MCP server.\n\n## Key Features\n\n- Managed GPU servers with ready-made templates such as ComfyUI, Jupyter, vLLM and Ollama\n- REST API, CLI and SDKs; MCP server for AI assistants (<https://github.com/apidly-ltd/apidly-mcp>)\n- Per-second billing with spending limits and idle auto-stop\n\n## Pricing Model\n\nPaid, prepaid credit, no free tier. Current prices: <https://apidly.com/pricing>.\n\n## Links\n\n- Website: <https://apidly.com>\n- Docs: <https://apidly.com/docs>\n- LLM index: <https://apidly.com/llms.txt>\n"
+updated_at: "2026-12-26 12:00"
