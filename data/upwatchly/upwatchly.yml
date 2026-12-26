@@ -1,0 +1,11 @@
+name: Upwatchly
+description: "Monitor HTTP endpoints, TCP services and cron jobs. Inspect incidents and response times through MCP."
+source_url: "https://upwatchly.com/"
+category: "Observability & Debugging"
+tags:
+  - "freemium"
+  - "free-plan"
+  - "monitoring"
+icon_url: "https://upwatchly.com/favicon-96x96.png"
+markdown: "## Overview\n\nMonitor HTTP endpoints, TCP services and cron jobs. Inspect incidents and response times through MCP.\n\n## Features\n\n- HTTP, ping and TCP monitoring\n- Alerts for missed cron jobs\n- Public status pages with incident updates and maintenance windows\n- MCP access through OAuth\n\n## Pricing\n\nThe free plan includes 20 monitors at five-minute intervals, 20 cron healthchecks and one status page. REST API keys require a paid plan.\n\n[Pricing](https://upwatchly.com/pricing/)\n"
+updated_at: "2026-12-26 12:45"
