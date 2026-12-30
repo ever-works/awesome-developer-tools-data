@@ -1,5 +1,5 @@
 name: "Silt"
-description: "Canvas where design engineers design on their live running React app, with real code underneath, using Claude Code, Codex or Cursor."
+description: "Mac app with a canvas where design engineers design on their live running React app, with real code underneath, using Claude Code, Codex or Cursor."
 source_url: "https://silt.app/"
 category: "Design-to-Code & Frontend Tools"
 tags:
@@ -10,20 +10,21 @@ icon_url: "https://silt.app/flower-head.png"
 markdown: |-
   # Silt
 
-  Silt is a canvas where design engineers design on their live running React app (Next.js or Vite), with real code underneath. Claude Code, Codex, Cursor and other agents edit the real code, and each change ships as a GitHub pull request with before and after screenshots. Silt includes an MCP server that agents can connect to from Settings > Agents > Use Silt from other apps.
+  Silt is a Mac app with a canvas where design engineers design on their live running React app (Next.js or Vite), with real code underneath. Claude Code, Codex, Cursor and other agents edit the real code, and each change ships as a GitHub pull request with before and after screenshots. Silt includes an MCP server that agents can connect to from Settings > Agents > Use Silt from other apps.
 
   ## Details
 
+  - Runs on: macOS
   - Works with: Next.js and Vite React apps
   - Agents: Claude Code, Codex, Cursor and others
 
   ## Pricing
 
-  Freemium. Free plan with 20 messages a day. Pro is $20 a month billed yearly or $25 monthly.
+  Freemium. Free plan with 20 messages a day, after a 7-day Pro trial. Pro is $20 a month billed yearly or $25 monthly.
 
   ## Links
 
   - Website: <https://silt.app/>
   - MCP docs: <https://silt.app/docs/mcp>
   - MCP setup guide: <https://github.com/Siltai/silt-mcp-guide>
-updated_at: "2026-12-29 17:45"
+updated_at: "2026-12-30 08:13"
